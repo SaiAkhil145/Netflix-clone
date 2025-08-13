@@ -173,9 +173,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Contact
 
-Your Name - your.email@example.com
+Your Name - sairevu03@gmail.com
 
-Project Link: [https://github.com/yourusername/netflix-clone](https://github.com/yourusername/netflix-clone)
+Project Link: [https://github.com/SaiAkhil145/netflix-clone](https://github.com/SaiAkhil145/netflix-clone)
 
 ---
 

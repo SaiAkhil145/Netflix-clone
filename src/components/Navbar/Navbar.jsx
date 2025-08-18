@@ -29,7 +29,7 @@ const Navbar = () => {
   return (
     <div className='navbar' ref={navRef}>
       <div className="navbar-left">
-        <img src={logo} alt="Netflix Logo" />
+        <a href="/"><img src={logo} alt="Netflix Logo" /></a>
         <ul>
           <li>Home</li>
           <li>TV Shows</li>
